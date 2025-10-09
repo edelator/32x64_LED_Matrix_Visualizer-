@@ -6,5 +6,8 @@ Splash Screen
 Visualizer
 
 
-[![In Action](https://img.youtube.com/vi/1v12yYJ6TKE/0.jpg)](https://www.youtube.com/watch?v=1v12yYJ6TKE "Matrix")
+[![In Action](https://img.youtube.com/vi/nHYxy7hHpQE/0.jpg)](https://www.youtube.com/watch?v=nHYxy7hHpQE "Matrix")
 Video
+
+
+https://youtu.be/nHYxy7hHpQE

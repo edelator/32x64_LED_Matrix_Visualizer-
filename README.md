@@ -8,6 +8,3 @@ Visualizer
 
 [![In Action](https://img.youtube.com/vi/nHYxy7hHpQE/0.jpg)](https://www.youtube.com/watch?v=nHYxy7hHpQE "Matrix")
 Video
-
-
-https://youtu.be/nHYxy7hHpQE
